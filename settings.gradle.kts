@@ -14,4 +14,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "HappWidget"
-include(":app")
+include(":app") 
