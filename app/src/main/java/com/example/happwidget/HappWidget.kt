@@ -12,7 +12,6 @@ import androidx.glance.appwidget.provideContent
 import androidx.glance.Button
 import androidx.glance.layout.Column
 import androidx.glance.layout.fillMaxSize
-import androidx.glance.layout.padding
 import androidx.glance.text.Text
 
 class HappWidget : GlanceAppWidget() {
@@ -25,9 +24,7 @@ class HappWidget : GlanceAppWidget() {
     @Composable
     private fun WidgetContent() {
         Column(
-            modifier = GlanceModifier
-                .fillMaxSize()
-                .padding(8.dp)
+            modifier = GlanceModifier.fillMaxSize()
         ) {
             Text(text = "Happ VPN")
             Button(
